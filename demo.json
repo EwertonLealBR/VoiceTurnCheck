@@ -1,0 +1,8 @@
+[
+  {"id":"pt-ok","reference":"Abra as notas","transcript":"abra   as notas","expected":"open:notes","observed":"open:notes"},
+  {"id":"en-route","reference":"Show the blue folder","transcript":"Show the blue folder","expected":"show:blue","observed":"show:green"},
+  {"id":"pt-neg","reference":"Não envie a mensagem","transcript":"Envie a mensagem","expected":"no_action","observed":"send:message"},
+  {"id":"en-value","reference":"Set zoom to 80%","transcript":"Set zoom to 18%","expected":"zoom:80","observed":"zoom:80"},
+  {"id":"pt-gap","reference":"Salvar como rascunho","transcript":"Salvar como rascunho","expected":"save:draft"},
+  {"id":"en-empty","reference":"Open notes","transcript":"","expected":"open:notes","observed":null}
+]
